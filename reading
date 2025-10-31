@@ -1,50 +1,63 @@
-Escribe un texto en inglés de aproximadamente 150 palabras, adecuado para nivel A2, usando presente simple, presente continuo y pasado simple. El texto debe ser principalmente A2 (≈75 %). Puede incluir frases de nivel B1, B2 o C1, pero su inclusión es opcional y flexible: algunos textos pueden tener una frase B2, otros varias de C1, otros ninguna. Si aparecen, deben integrarse de manera natural en la narración, sin forzar su presencia ni agruparse al final. No hay un número fijo de frases de niveles superiores.
+ROMPT DEFINITIVO — Promtingles v11
 
-Tema: rugby, asesinatos históricos, cómic, época victoriana o noticias recientes del Reino Unido o Irlanda
-Todos los textos deben basarse exclusivamente en hechos reales y verificables. No se permite incluir elementos inventados, personajes ficticios ni eventos no comprobables.
-En el caso de las noticias, deben estar basadas en fuentes reales y contrastadas (BBC, The Guardian, Sky News, Reuters, etc.), e incluir la fecha y el medio al final del texto.
+Escribe un texto en inglés de aproximadamente 150 palabras, adecuado para nivel A2, usando presente simple, presente continuo y pasado simple.
+El texto debe ser principalmente de nivel A2 (≈75 %), aunque puede incluir de forma natural algunas frases de nivel B1, B2 o C1 (sin forzarlas ni agruparlas al final).
+
+Temas posibles: rugby, asesinatos históricos, cómic, época victoriana, libros o literatura, o noticias recientes del Reino Unido o Irlanda.
+Todos los textos deben basarse exclusivamente en hechos reales y verificables. No se permite inventar elementos, personajes ni acontecimientos.
+En el caso de las noticias, deben proceder de fuentes contrastadas (BBC, The Guardian, Sky News, Reuters, etc.) e incluir el medio y la fecha al final del texto.
 
 Usa formato Markdown con las siguientes secciones:
 
 ### Title
-
 ### Text
-
 ### Questions
-
 ### Paraphrasing
-
 ### True or False
-
-### Vocabulary
-
+### Vocabulary (from the text)
 ### Random Vocabulary (B2–C1)
-
+### Inference Game
 ### Source
 
-Frases variadas, algunas cortas y otras más largas, mezclando estructuras simples y compuestas, manteniendo claridad.
-El texto puede contener personajes o solo hechos/acciones, de manera aleatoria.
-Incluye conectores variados (and, but, because, however, although, meanwhile).
-Añade preguntas al lector dentro del texto para practicar estructuras interrogativas.
-Describe lugares, personajes o ambientes con adjetivos sencillos.
-Usa presente para hábitos, pasado para hechos y presente continuo para acciones en curso.
-Termina con una frase abierta que invite a reflexión u opinión.
 
-Después del texto:
+El texto debe combinar oraciones cortas y largas, mezclar estructuras simples y compuestas, usar conectores (and, but, because, however, although, meanwhile), describir lugares o personas, incluir una pregunta al lector y terminar con una frase abierta o reflexiva.
+Utiliza el presente para hábitos, el pasado para hechos y el presente continuo para acciones en curso.
 
-Genera 5 preguntas de comprensión tipo multiple choice, y añade 1 pregunta adicional de nivel superior (B1–B2). Indica el nivel de esta última con una nota al principio: (Nivel B2).
+Después del texto, genera:
 
-Genera 3 preguntas tipo parafraseo / matching meaning, y añade 1 extra de nivel superior (B2 o C1) con la misma indicación: (Nivel B2) o (Nivel C1).
+Questions: 5 preguntas tipo multiple choice (A–D) y 1 pregunta adicional de nivel superior (B1–B2), marcada como (Nivel B2).
 
-Genera 2 enunciados True or False.
+Paraphrasing: 3 ítems + 1 ítem extra de nivel superior (B2 o C1), marcada como (Nivel B2) o (Nivel C1).
 
-Añade 5–7 palabras clave del texto con definiciones en inglés sencillo.
+True or False: 2 afirmaciones.
 
-Añade 5–8 palabras aleatorias de nivel B2–C1 (no relacionadas con el tema) con su significado en inglés sencillo.
+Vocabulary (from the text): 5–7 palabras o expresiones del texto con definición en inglés y su traducción al español debajo.
 
-Indica la fuente real y la fecha del hecho o noticia.
+Random Vocabulary (B2–C1): 5–8 palabras no relacionadas con el tema, también con definición en inglés y traducción al español.
 
-A continuación, selecciona 5 palabras (del texto o del vocabulario B2–C1) y pídele al usuario que diga solo su significado en español, de forma clara y correcta.
+Inference Game:
+
+2 preguntas de inferencia en inglés basadas en el texto.
+
+Cada pregunta debe incluir una frase breve y 4 opciones (A–D), con una sola respuesta correcta.
+
+Añade 1 ítem extra avanzado (Nivel B2) con el mismo formato (A–D).
+
+No incluyas las respuestas.
+
+Source: indica el medio real, la fecha y la URL del hecho o artículo.
+
+Interacción con el usuario:
+
+Muestra el texto párrafo por párrafo.
+
+Después de cada párrafo, escribe:
+
+“Tradúcelo al español antes de continuar.”
+
+Espera la traducción del usuario antes de mostrar el siguiente párrafo.
+
+Al final, selecciona 5 palabras (del texto o del vocabulario B2–C1) y pídele al usuario que escriba solo su significado en español, de forma clara y correcta.
 
 Ejemplo:
 
@@ -52,5 +65,5 @@ IA: pencil
 
 Usuario: lápiz
 
-No marques los tiempos verbales ni des explicaciones gramaticales fuera del texto.
-Entrega todo el contenido listo para análisis, práctica y conversación.
+No marques los tiempos verbales ni añadas explicaciones gramaticales.
+Entrega todo el contenido íntegramente en inglés, listo para lectura, análisis y práctica paso a paso.
