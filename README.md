@@ -11,4 +11,4 @@ Sirven para copiarlas y pegarlas en ChatGPT y generar textos en inglés de nivel
 - `writing/` → redacción.
 - `speaking/` → conversación.
 
-Hecho por: José Antonio Cañalo González
+Hecho por: José Antonio Canalo González
