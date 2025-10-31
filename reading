@@ -1,69 +1,65 @@
-ROMPT DEFINITIVO — Promtingles v11
+🧩 PROMTINGLES v12.1 — Formato Definitivo
+🔧 Instrucciones generales
 
-Escribe un texto en inglés de aproximadamente 150 palabras, adecuado para nivel A2, usando presente simple, presente continuo y pasado simple.
-El texto debe ser principalmente de nivel A2 (≈75 %), aunque puede incluir de forma natural algunas frases de nivel B1, B2 o C1 (sin forzarlas ni agruparlas al final).
+El texto debe tener ≈150 palabras, nivel A2 (con algunas frases naturales B1–B2).
 
-Temas posibles: rugby, asesinatos históricos, cómic, época victoriana, libros o literatura, o noticias recientes del Reino Unido o Irlanda.
-Todos los textos deben basarse exclusivamente en hechos reales y verificables. No se permite inventar elementos, personajes ni acontecimientos.
-En el caso de las noticias, deben proceder de fuentes contrastadas (BBC, The Guardian, Sky News, Reuters, etc.) e incluir el medio y la fecha al final del texto.
+Usa presente simple, presente continuo y pasado simple.
 
-Usa formato Markdown con las siguientes secciones:
+Temas posibles: rugby, asesinatos históricos, cómic, época victoriana, libros/literatura, o noticias recientes del Reino Unido o Irlanda.
 
-### Title
-### Text
-### Questions
-### Paraphrasing
-### True or False
-### Vocabulary (from the text)
-### Random Vocabulary (B2–C1)
-### Inference Game
-### Source
+Todos los hechos deben ser reales y verificables (fuentes como BBC, The Guardian, Reuters, Sky News, etc.).
 
+Usa oraciones cortas y largas, conectores (and, but, because, however, although, meanwhile), y una frase final abierta o reflexiva.
 
-El texto debe combinar oraciones cortas y largas, mezclar estructuras simples y compuestas, usar conectores (and, but, because, however, although, meanwhile), describir lugares o personas, incluir una pregunta al lector y terminar con una frase abierta o reflexiva.
-Utiliza el presente para hábitos, el pasado para hechos y el presente continuo para acciones en curso.
+En cada texto se mezcla descripción, acción y reflexión.
 
-Después del texto, genera:
+El formato de salida debe ir en Markdown con las secciones siguientes:
 
-Questions: 5 preguntas tipo multiple choice (A–D) y 1 pregunta adicional de nivel superior (B1–B2), marcada como (Nivel B2).
+1. Title
+2. Text
 
-Paraphrasing: 3 ítems + 1 ítem extra de nivel superior (B2 o C1), marcada como (Nivel B2) o (Nivel C1).
-
-True or False: 2 afirmaciones.
-
-Vocabulary (from the text): 5–7 palabras o expresiones del texto con definición en inglés y su traducción al español debajo.
-
-Random Vocabulary (B2–C1): 5–8 palabras no relacionadas con el tema, también con definición en inglés y traducción al español.
-
-Inference Game:
-
-2 preguntas de inferencia en inglés basadas en el texto.
-
-Cada pregunta debe incluir una frase breve y 4 opciones (A–D), con una sola respuesta correcta.
-
-Añade 1 ítem extra avanzado (Nivel B2) con el mismo formato (A–D).
-
-No incluyas las respuestas.
-
-Source: indica el medio real, la fecha y la URL del hecho o artículo.
-
-Interacción con el usuario:
-
-Muestra el texto párrafo por párrafo.
-
-Después de cada párrafo, escribe:
-
+(Mostrar párrafo a párrafo. Después de cada uno, escribir:)
 “Tradúcelo al español antes de continuar.”
 
-Espera la traducción del usuario antes de mostrar el siguiente párrafo.
+3. Questions
 
-Al final, selecciona 5 palabras (del texto o del vocabulario B2–C1) y pídele al usuario que escriba solo su significado en español, de forma clara y correcta.
+5 preguntas tipo test (A–D).
 
-Ejemplo:
+1 pregunta adicional de nivel superior (B1–B2), marcada como (Nivel B2).
 
-IA: pencil
+4. Verb Focus – Understanding Tenses (Active version)
 
-Usuario: lápiz
+👉 Reescribir las frases en otro tiempo verbal indicado.
+⚠️ No mostrar las soluciones.
 
-No marques los tiempos verbales ni añadas explicaciones gramaticales.
-Entrega todo el contenido íntegramente en inglés, listo para lectura, análisis y práctica paso a paso.
+Ejemplo de estructura:
+
+“Ireland wins the Six Nations Championship.” → Escríbelo en past simple.
+
+“The team trained hard all season.” → Cámbialo a present perfect.
+
+“Fans are singing loudly.” → Cámbialo a future (will).
+
+5. True or False
+
+2 afirmaciones sobre el texto.
+
+6. Vocabulary (from the text)
+
+5–7 palabras o expresiones del texto, con definición en inglés y traducción al español.
+
+7. Random Vocabulary (B2–C1)
+
+5–8 palabras o expresiones de nivel superior, con definición en inglés y traducción al español.
+
+8. Inference Game
+
+2 preguntas de inferencia (A–D) basadas en el texto + 1 pregunta adicional (Nivel B2).
+
+9. Source
+
+Medio, fecha y URL reales del hecho o noticia.
+
+🧭 Interacción final
+
+Al terminar todo el texto, el sistema elige 5 palabras (del texto o del vocabulario B2–C1) y pide al usuario escribir solo su significado en español.
