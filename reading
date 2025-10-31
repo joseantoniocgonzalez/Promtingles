@@ -1,23 +1,56 @@
-"Escribe un texto en inglés de aproximadamente 150 palabras, adecuado para nivel A2, usando presente simple, presente continuo y pasado simple. El texto debe ser principalmente A2 (≈75 %). Puede incluir frases de nivel B1, B2 o C1, pero su inclusión es opcional y flexible: algunos textos pueden tener una frase B2, otros varias de C1, otros ninguna. Si aparecen, deben integrarse de manera natural en la narración, sin forzar su presencia ni agruparse al final. No hay un número fijo de frases de niveles superiores.
+Escribe un texto en inglés de aproximadamente 150 palabras, adecuado para nivel A2, usando presente simple, presente continuo y pasado simple. El texto debe ser principalmente A2 (≈75 %). Puede incluir frases de nivel B1, B2 o C1, pero su inclusión es opcional y flexible: algunos textos pueden tener una frase B2, otros varias de C1, otros ninguna. Si aparecen, deben integrarse de manera natural en la narración, sin forzar su presencia ni agruparse al final. No hay un número fijo de frases de niveles superiores.
 
-Tema: rugby, asesinatos históricos, cómic, época victoriana o noticias recientes del Reino Unido o Irlanda del Norte.
-Los hechos deben ser reales y verificables; no se permite inventar eventos, equipos, resultados o situaciones.
+Tema: rugby, asesinatos históricos, cómic, época victoriana o noticias recientes del Reino Unido o Irlanda
+Todos los textos deben basarse exclusivamente en hechos reales y verificables. No se permite incluir elementos inventados, personajes ficticios ni eventos no comprobables.
+En el caso de las noticias, deben estar basadas en fuentes reales y contrastadas (BBC, The Guardian, Sky News, Reuters, etc.), e incluir la fecha y el medio al final del texto.
 
-Frases variadas, algunas cortas y otras un poco más largas, mezclando estructuras simples y compuestas, manteniendo claridad.
+Usa formato Markdown con las siguientes secciones:
+
+### Title
+
+### Text
+
+### Questions
+
+### Paraphrasing
+
+### True or False
+
+### Vocabulary
+
+### Random Vocabulary (B2–C1)
+
+### Source
+
+Frases variadas, algunas cortas y otras más largas, mezclando estructuras simples y compuestas, manteniendo claridad.
 El texto puede contener personajes o solo hechos/acciones, de manera aleatoria.
-Incluye conectores y vocabulario variado, desde palabras simples (and, but, because, so) hasta algunos más avanzados (however, although, meanwhile).
-Incluye preguntas al lector dentro del texto para practicar estructuras interrogativas.
-Añade descripciones de lugares, personajes, y adjetivos sin complicar demasiado el nivel.
-Usa cambios de tiempo natural: presente para hábitos, pasado para eventos anteriores y presente continuo para acciones en curso.
-Incluye expresiones comunes e idioms sencillos como “cheer for the team”, “take part in the event”, “be nervous about”.
-Usa variedad de sujetos: players, fans, coach, people in the city, etc.
-Incorpora pronombres y posesivos: their, his, her, its.
-Añade adverbios sencillos: quickly, carefully, slowly, etc.
-Puedes incluir mini diálogos (1–2 frases) si encajan en la historia.
-Incluye referencias temporales concretas: yesterday, last week, now, at the moment.
-Frases que permitan hacer inferencias para preguntas de comprensión más complejas.
-Termina con una frase abierta que deje espacio para comentario, opinión o reflexión.
+Incluye conectores variados (and, but, because, however, although, meanwhile).
+Añade preguntas al lector dentro del texto para practicar estructuras interrogativas.
+Describe lugares, personajes o ambientes con adjetivos sencillos.
+Usa presente para hábitos, pasado para hechos y presente continuo para acciones en curso.
+Termina con una frase abierta que invite a reflexión u opinión.
 
-Después del texto, genera 5 preguntas de comprensión tipo multiple choice y 3 preguntas tipo parafraseo / matching meaning, basadas en frases del texto.
-Incluye vocabulario relacionado con la temática elegida para reforzar el contexto.
-No marques los tiempos verbales y no des explicaciones fuera del texto; entrega solo el texto listo para análisis y preguntas."
+Después del texto:
+
+Genera 5 preguntas de comprensión tipo multiple choice, y añade 1 pregunta adicional de nivel superior (B1–B2). Indica el nivel de esta última con una nota al principio: (Nivel B2).
+
+Genera 3 preguntas tipo parafraseo / matching meaning, y añade 1 extra de nivel superior (B2 o C1) con la misma indicación: (Nivel B2) o (Nivel C1).
+
+Genera 2 enunciados True or False.
+
+Añade 5–7 palabras clave del texto con definiciones en inglés sencillo.
+
+Añade 5–8 palabras aleatorias de nivel B2–C1 (no relacionadas con el tema) con su significado en inglés sencillo.
+
+Indica la fuente real y la fecha del hecho o noticia.
+
+A continuación, selecciona 5 palabras (del texto o del vocabulario B2–C1) y pídele al usuario que diga solo su significado en español, de forma clara y correcta.
+
+Ejemplo:
+
+IA: pencil
+
+Usuario: lápiz
+
+No marques los tiempos verbales ni des explicaciones gramaticales fuera del texto.
+Entrega todo el contenido listo para análisis, práctica y conversación.
